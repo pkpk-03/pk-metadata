@@ -1,0 +1,18 @@
+{
+  "name": "PK",
+  "symbol": "PK",
+  "description": "PK est un projet de jeton utilitaire sur Solana, conçu pour une offre initiale de 100 millions de PK sans émission supplémentaire après finalisation.",
+  "image": "https://image.noelshack.com/fichiers/2026/49/4/1796323074-logo-pooka.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://image.noelshack.com/fichiers/2026/49/4/1796323074-logo-pooka.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {
+    "discord": "https://discord.gg/pooka"
+  }
+}
